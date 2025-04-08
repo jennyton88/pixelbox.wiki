@@ -62,16 +62,16 @@ Default buttons for keyboard
 - `A`: Space
 - `B`: KeyX
 
-## Configure your own inputs in the app:
+## Configure your own inputs in the app
 Path: `Project` > `Settings` > `Controls`
 
 
-### Option modules:
+### Option modules
 
 Enable/disable the module by clicking the box on the left of the module's name.
 
 
-### Keyboard:
+### Keyboard
 
 '+' button at the bottom of the button list adds a new button input.
 
@@ -93,7 +93,7 @@ Additional notes:
 Analog stick to dpad
 
 
-### Pointer Events:
+### Pointer Events
 
 Allow multitouch
 
@@ -102,7 +102,7 @@ Disable context menu
 Hide mouse pointer
 
 
-## Input Examples:
+## Input Examples
 
 ```
 if (btnp.up) {
