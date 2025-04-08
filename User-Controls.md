@@ -1,5 +1,3 @@
-# User Controls
-
 Access button states based on the names you gave the inputs.
 
 ## Button States
@@ -64,7 +62,7 @@ Default buttons for keyboard
 - `A`: Space
 - `B`: KeyX
 
-## Configure your own inputs in the Pixelbox App:
+## Configure your own inputs in the app:
 Path: `Project` > `Settings` > `Controls`
 
 
