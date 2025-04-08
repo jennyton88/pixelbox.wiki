@@ -1,6 +1,9 @@
+# User Controls
+
 Access button states based on the names you gave the inputs.
 
 ## Button States
+
 - btn: continuously pressed
 - btnp: pressed during current frame
 - btnr: released during current frame
@@ -10,14 +13,14 @@ Access button states based on the names you gave the inputs.
 The `gamepad` module allows for easy access to gamepads if the browser supports it. 
 Enable the gamepad in project settings to give you access to these objects on the global scope.
 
-```
+```js
 gamepads[id]; // get gamepad state, where id is in the range [0..4] (4 is computer keyboard)
 gamepad; // merge states of all gamepads and return a global gamepad state
 ```
 
 Gamepad state works like keyboard controls: You can get the state of each button, plus the values of analog controls.
 
-```
+```js
 var state = gamepads[0]; // get state of gamepad id 0
 
 // buttons:
@@ -62,14 +65,13 @@ Default buttons for keyboard
 - `A`: Space
 - `B`: KeyX
 
-## Configure your own inputs in the app
-Path: `Project` > `Settings` > `Controls`
+## Configure Your Own Inputs In The App
 
+Path: `Project` > `Settings` > `Controls`
 
 ### Option modules
 
 Enable/disable the module by clicking the box on the left of the module's name.
-
 
 ### Keyboard
 
@@ -87,11 +89,9 @@ Additional notes:
 
 - If the button input isn't working when you run your project, check if the input appears in the list as it may not been saved correctly. Try re-entering the input again.
 
-
 ### Gamepads
 
 Analog stick to dpad
-
 
 ### Pointer Events
 
@@ -101,13 +101,10 @@ Disable context menu
 
 Hide mouse pointer
 
-
 ## Input Examples
 
-```
+```js
 if (btnp.up) {
     // do something when pressed
 }
 ```
-
-

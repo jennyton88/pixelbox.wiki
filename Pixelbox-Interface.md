@@ -1,4 +1,4 @@
-## Pixelbox Game Engine
+# Pixelbox Game Engine
 
 When you start up Pixelbox for the first time, a screen pops up where you can see 'New' and 'Open' buttons.
 
@@ -13,6 +13,7 @@ You can import projects using 'Open', choose the `.pixelbox` file when importing
 ## Default Pixelbox Project
 
 5 windows are displayed:
+
 - assets
 - tile brush
 - map
@@ -20,35 +21,38 @@ You can import projects using 'Open', choose the `.pixelbox` file when importing
 - palette
 
 ### Assets
+
 This is the folder where your maps, tilesheet, and color palette are stored.
 
 maps.json
+
 - right click to create a new folder / map
- - default folder names are `dir + number`
- - default map names are `untitled`
- - right click subsequent folders created to rename them, or add new maps
+  - default folder names are `dir + number`
+  - default map names are `untitled`
+  - right click subsequent folders created to rename them, or add new maps
 
 map
+
 - click the map to display it in the map window, this will be your current working map
 - note: you can't rename maps here, do it in map window
 - right click to:
- - edit map: display it in map window
- - load to map clipboard
- - duplicate map
- - copy map path
- - delete map
+  - edit map: display it in map window
+  - load to map clipboard
+  - duplicate map
+  - copy map path
+  - delete map
 
 There is a default tilesheet and color palette for you to try creating a project straight away!
 
 palette.png
+
 - this is the color palette displayed in the palette window
 - format should be 1x1 pixel colors in a grid
- - TODO: needs testing for unique colors, how many colors can be added
+  - TODO: needs testing for unique colors, how many colors can be added
 
 tilesheet.png
+
 - this will be displayed in tilesheet
 - max 128x128 pixel size
- - the default size is 8x8 sprites, this can be changed in settings
+  - the default size is 8x8 sprites, this can be changed in settings
 - TODO: there can be multiple tilesheets
-
-
